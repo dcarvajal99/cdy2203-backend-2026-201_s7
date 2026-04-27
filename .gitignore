@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Logs y archivos temporales ###
+*.log
+*.log.*
+*.tmp
+backend.log
+salida.txt
+resultado-tests.txt
